@@ -39,18 +39,18 @@ function ChevronIcon({ dir = 'left' }) {
 }
 
 const GUIA_OLEOS = [
-  { id:'oleo-alecrim',        nome:'Óleo de Alecrim',        tag:'Fortalecimento capilar' },
-  { id:'oleo-uva',            nome:'Óleo de Semente de Uva', tag:'Peles acneicas, cicatrizes' },
-  { id:'oleo-coco',           nome:'Óleo de Coco',           tag:'Hidratação + demaquilante' },
-  { id:'oleo-girassol',       nome:'Óleo de Girassol',       tag:'Vitamina E, elasticidade' },
-  { id:'oleo-amendoas',       nome:'Óleo de Amêndoas Doce',  tag:'Estrias e ressecamento' },
-  { id:'oleo-ricino',         nome:'Óleo de Rícino',         tag:'Umectação capilar' },
-  { id:'rosa-mosqueta-gotas', nome:'Óleo de Rosa Mosqueta',  tag:'Antienvelhecimento' },
-  { id:'oleo-copaiba',        nome:'Óleo de Copaíba',        tag:'Cicatrizes e manchas' },
-  { id:'oleo-babosa',         nome:'Óleo de Babosa',         tag:'Couro cabeludo, sol' },
-  { id:'oleo-abacate',        nome:'Óleo de Abacate',        tag:'Couro cabeludo + pele' },
-  { id:'oleo-argan',          nome:'Óleo de Argan',          tag:'Anti-friz, circulação' },
-  { id:'glicerina',           nome:'Glicerina Sobral',       tag:'Hidratante universal' },
+  { id:'oleo-alecrim',        nome:'Óleo de Alecrim',        tag:'Fortalecimento e proteção' },
+  { id:'oleo-uva',            nome:'Óleo de Semente de Uva', tag:'Hidratação e regeneração' },
+  { id:'oleo-coco',           nome:'Óleo de Coco',           tag:'Proteção e hidratação' },
+  { id:'oleo-girassol',       nome:'Óleo de Girassol',       tag:'Brilho e suavidade' },
+  { id:'oleo-amendoas',       nome:'Óleo de Amêndoas Doce',  tag:'Hidratação e maciez' },
+  { id:'oleo-ricino',         nome:'Óleo de Rícino',         tag:'Fortalecimento e firmeza' },
+  { id:'rosa-mosqueta-gotas', nome:'Óleo de Rosa Mosqueta',  tag:'Brilho e nutrição' },
+  { id:'oleo-copaiba',        nome:'Óleo de Copaíba',        tag:'Suavidade' },
+  { id:'oleo-babosa',         nome:'Óleo de Babosa',         tag:'Redução da queda e hidratação' },
+  { id:'oleo-abacate',        nome:'Óleo de Abacate',        tag:'Nutrição e vitalidade' },
+  { id:'oleo-argan',          nome:'Óleo de Argan',          tag:'Antioxidante e reparação' },
+  { id:'glicerina',           nome:'Glicerina Sobral',       tag:'Umectação e definição' },
 ];
 
 export default function MisturinhasPage() {
